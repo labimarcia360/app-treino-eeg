@@ -4,7 +4,7 @@ Aplicativo web interativo para treinar a localização, a função e a colocaç�
 
 ## Como abrir
 
-1. Baixe o arquivo `index.html`.
+1. Baixe o arquivo `../index.html`.
 2. Dê duplo clique nele (abre no navegador) **ou** hospede no GitHub Pages e acesse pelo link.
 3. Não precisa de instalação, servidor ou internet — funciona offline, direto no navegador (Chrome, Safari, Firefox, Edge).
 4. Funciona em computador e celular.
@@ -50,7 +50,7 @@ Estatísticas de acerto no Quiz e no Quebra-cabeça (eles compartilham a mesma p
 
 ## Publicando no GitHub Pages (opcional, para dar um link de acesso)
 
-1. Suba o arquivo `index.html` para um repositório no GitHub.
+1. Suba o arquivo `../index.html` para um repositório no GitHub.
 2. Em **Settings → Pages**, selecione a branch (geralmente `main`) e a pasta raiz (`/`).
 3. O GitHub gera um link público, algo como `https://seu-usuario.github.io/nome-do-repo/index.html`.
 4. Compartilhe esse link com quem for testar — não precisa de instalação nenhuma do lado deles.

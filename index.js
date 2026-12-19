@@ -1,2 +1,0 @@
-<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=archive/prototypes/index.js"><title>Protótipo de servidor arquivado</title><link rel="canonical" href="archive/prototypes/index.js"></head><body><p>Esta página foi reorganizada. <a href="archive/prototypes/index.js">Continuar</a>.</p><script>location.replace("archive/prototypes/index.js");</script></body></html>
