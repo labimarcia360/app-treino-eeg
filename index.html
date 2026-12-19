@@ -101,7 +101,7 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
 /* LEGENDA */
 .legend { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 16px; }
 .leg { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text-dim); font-weight: 500; }
-.leg-dot { width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 6px currentColor; }
+.leg-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(245,245,247,0.72); box-shadow: 0 0 6px currentColor; }
 
 /* ESTADOS E BOTÕES */
 .empty-st { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center; gap: 8px; }
@@ -129,7 +129,7 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
 .tag, .el-pill { background: rgba(255,215,0,0.12); color: var(--blue); border: 1px solid rgba(255,215,0,0.35); font-size: 11px; padding: 4px 10px; border-radius: 12px; font-weight: 700; text-transform: uppercase; display: inline-block; margin-bottom: 8px; letter-spacing: 0.04em; }
 
 /* DADOS ELETRODOS NO MAPA */
-.elec { cursor: pointer; transition: r 0.15s, stroke-width 0.15s, fill 0.2s, filter 0.15s; }
+.elec { cursor: pointer; stroke: #f5f5f7; stroke-width: 1.5; transition: r 0.15s, stroke-width 0.15s, fill 0.2s, filter 0.15s; }
 .elec:hover { stroke: var(--gold); stroke-width: 3; filter: brightness(1.15); }
 .elec.active { r: 16; stroke: var(--gold); stroke-width: 4; }
 .elec.quiz-target { cursor: pointer; }
