@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#102033"/>
-  <text x="32" y="38" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="-1">EEG</text>
-  <path d="M18 47h28" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#f6f8fb" stroke="#dbe3ec" stroke-width="2"/>
+  <text x="32" y="39" text-anchor="middle" fill="#102033" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-2">MC</text>
+  <path d="M22 49h7l3-5 4 8 3-3h3" fill="none" stroke="#168fbd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
