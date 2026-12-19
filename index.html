@@ -248,7 +248,7 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
 .ref-card ul, .ref-card ol { color: var(--text); }
 .ref-card .nota { background: var(--panel-soft); border-left: 4px solid var(--gold); padding: 12px; border-radius: 0 4px 4px 0; font-size: 12px; color: var(--text); font-weight: 500; }
 .ref-card .nota.purple { border-left-color: var(--gold); }
-.ref-container a { color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 3px; }.ref-container a:hover { color: #f5f5f7; }.src-note { text-align: center; font-size: 11px; color: var(--text-faint); margin: 10px 0 30px; line-height: 1.6; }
+.ref-source { margin-top: 12px; margin-bottom: 0; color: var(--text-dim); font-size: 11px; line-height: 1.5; }.ref-container a { color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 3px; }.ref-container a:hover { color: #f5f5f7; }.src-note { text-align: center; font-size: 11px; color: var(--text-faint); margin: 10px 0 30px; line-height: 1.6; }
 
 /* TABELAS */
 .tbl-container { max-width: 900px; margin: 20px auto; padding: 20px; background: var(--panel); border-radius: 8px; border: 1px solid var(--border); }
@@ -438,54 +438,59 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
 
     <!-- REFERÊNCIAS TAB -->
     <div id="t-ref" class="tab-content" style="overflow-y: auto;">
-            <div class="ref-container">
+                  <div class="ref-container">
         <div class="ref-card">
-          <h3><span class="step-n">1</span>O que o sistema 10–20 descreve</h3>
-          <p>O sistema 10–20 padroniza posições de eletrodos no couro cabeludo usando medidas entre marcos anatômicos do crânio. As letras indicam regiões (Fp, F, C, T, P e O); os números indicam lateralidade e posição. O rótulo descreve uma posição no couro cabeludo e ajuda a comunicar a distribuição do sinal; sozinho, não confirma que uma estrutura cortical específica esteja diretamente abaixo nem constitui um diagnóstico.</p>
-          <div class="nota">“10–20” nomeia intervalos percentuais das medidas cranianas entre násio, ínio e pontos pré-auriculares. As medidas devem acompanhar a anatomia da cabeça. Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC (2017)</a> e <a href="https://pubmed.ncbi.nlm.nih.gov/28778476/" target="_blank" rel="noopener">IFCN (2017)</a>.</div>
+          <h3><span class="step-n">1</span>O básico do sistema 10–20</h3>
+          <p>O 10–20 é um jeito padronizado de marcar onde os eletrodos ficam no couro cabeludo. As posições são calculadas a partir de medidas da cabeça: entre násio e ínio, e entre os pontos pré-auriculares. Os intervalos usados nessas medidas são de 10% ou 20% — daí o nome do sistema.</p>
+          <p>As letras indicam a região do couro cabeludo; os números ajudam a localizar o ponto e mostram o lado da cabeça. O nome do eletrodo descreve a posição. Ele não localiza, sozinho, a origem de uma atividade no cérebro.</p>
+          <p class="ref-source">Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC — localização de eletrodos</a>.</p>
         </div>
+
         <div class="ref-card">
-          <h3><span class="step-n">2</span>Letras, números e nomes equivalentes</h3>
+          <h3><span class="step-n">2</span>Como ler os nomes</h3>
           <ul style="margin-left:20px;font-size:13px;line-height:1.8;">
-            <li><strong>Fp, F, C, T, P, O:</strong> frontopolar, frontal, central, temporal, parietal e occipital.</li>
-            <li><strong>Ímpares:</strong> lado esquerdo. <strong>Pares:</strong> lado direito.</li>
-            <li><strong>Z:</strong> posição na linha média, como Fz, Cz e Pz.</li>
-            <li><strong>A1/A2:</strong> posições auriculares frequentemente usadas como referências em montagens; não são o eletrodo terra.</li>
+            <li><strong>Fp, F, C, T, P e O:</strong> frontopolar, frontal, central, temporal, parietal e occipital.</li>
+            <li><strong>Número ímpar:</strong> lado esquerdo. <strong>Número par:</strong> lado direito.</li>
+            <li><strong>Z:</strong> linha média. Exemplos: Fz, Cz e Pz.</li>
+            <li><strong>A1 e A2:</strong> posições auriculares. Podem ser usadas como referência em uma montagem; não são o terra.</li>
           </ul>
-          <div class="nota">Em nomenclatura expandida 10–10, os nomes equivalentes são T3/T7, T4/T8, T5/P7 e T6/P8. Este treino mantém os rótulos T3–T6 usados no mapa 10–20 da SBNC. Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC (2017)</a>.</div>
+          <p>No sistema 10–10, quatro posições recebem outros nomes: T3 = T7, T4 = T8, T5 = P7 e T6 = P8. São nomes diferentes para as posições correspondentes. O mapa deste app usa a nomenclatura 10–20 da recomendação da SBNC.</p>
+          <p class="ref-source">Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC — localização de eletrodos</a>.</p>
         </div>
+
         <div class="ref-card">
-          <h3><span class="step-n">3</span>Sequência de medição</h3>
-          <ol style="margin-left:20px;font-size:13px;line-height:1.8;">
-            <li>Identifique násio, ínio e os pontos pré-auriculares.</li>
-            <li>Meça e registre a distância násio–ínio pela linha média; encontre Cz no ponto médio.</li>
-            <li>Meça a distância entre os pontos pré-auriculares, passando por Cz; marque T3/T4 a 10% a partir de cada ponto.</li>
-            <li>Use as subdivisões de 10% e 20% do sistema para posicionar os demais eletrodos, conferindo cobertura e simetria.</li>
-          </ol>
-          <div class="nota">O mapa é esquemático e serve para estudo. Na prática, faça as medidas no paciente; não use a imagem do app como molde proporcional. Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC (2017)</a>.</div>
+          <h3><span class="step-n">3</span>Antes de colocar os eletrodos</h3>
+          <p>Encontre e marque os pontos de referência: násio, ínio e os dois pontos pré-auriculares. Meça a cabeça e use essas medidas para posicionar os eletrodos nos intervalos previstos pelo sistema. Cz fica no cruzamento da linha násio–ínio com a linha entre os pontos pré-auriculares.</p>
+          <div class="nota">O desenho do app é um mapa de estudo, não está em escala. Na prática, faça as medidas na cabeça de cada paciente e siga o protocolo do serviço.</div>
+          <p class="ref-source">Fonte: <a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC — localização de eletrodos</a>.</p>
         </div>
+
         <div class="ref-card">
-          <h3><span class="step-n">4</span>Referência e terra: funções diferentes</h3>
-          <p><strong style="color:var(--gold);">Referência de aquisição:</strong> faz parte do circuito de medição do EEG digital e influencia todos os canais. Siga a configuração indicada pelo equipamento e pelo protocolo local. A diretriz técnica da ACNS recomenda que a referência digital seja adicional ao conjunto 10–20/10–10 e desaconselha o uso de orelhas ligadas como referência de aquisição.</p>
-          <p><strong style="color:var(--gold);">Terra isolado:</strong> é conectado ao jack apropriado do equipamento conforme o fabricante. Não deve ser conectado ao chassi do aparelho nem ao aterramento da instalação elétrica.</p>
-          <div class="nota">Verifique impedâncias antes do registro e reavalie eletrodos ruidosos durante o exame. A ACNS considera aceitáveis valores de até 10 kΩ em equipamentos digitais modernos, com impedâncias equilibradas; ruído pode ocorrer mesmo com impedância dentro da faixa. Fonte: <a href="https://www.acns.org/UserFiles/file/Guideline1-MinimumTechnicalRequirementsforPerofrmingClinicalEEG_v1.pdf" target="_blank" rel="noopener">ACNS (2016)</a>.</div>
+          <h3><span class="step-n">4</span>Referência e terra não são a mesma coisa</h3>
+          <p>A <strong>referência do registro</strong> participa da medição e afeta os canais. Em EEG digital, a ACNS recomenda usar uma referência adicional ao conjunto 10–20/10–10 e desaconselha ligar as orelhas entre si como referência digital. A montagem e a posição devem seguir o equipamento e o protocolo local.</p>
+          <p>O <strong>terra isolado</strong> vai somente à entrada indicada pelo fabricante no equipamento. Não o conecte ao chassi do aparelho nem ao aterramento da instalação elétrica.</p>
+          <p>Confira as impedâncias antes de começar e volte a verificar um eletrodo se aparecer ruído. A ACNS aceita até 10 kΩ em equipamentos digitais modernos; a IFCN/ILAE recomenda menos de 5 kΩ e considera aceitável ficar abaixo de 10 kΩ. Em ambos os casos, valores equilibrados entre eletrodos são importantes — e uma impedância aceitável não garante, por si só, um sinal sem artefatos.</p>
+          <p class="ref-source">Fontes: <a href="https://www.acns.org/UserFiles/file/Guideline1-MinimumTechnicalRequirementsforPerofrmingClinicalEEG_v1.pdf" target="_blank" rel="noopener">ACNS, Guideline 1 (2016)</a> e <a href="https://doi.org/10.1016/j.clinph.2023.01.002" target="_blank" rel="noopener">IFCN/ILAE (2023)</a>.</p>
         </div>
+
         <div class="ref-card">
-          <h3><span class="step-n">5</span>Qualidade do registro de rotina</h3>
-          <p>As recomendações resumidas pela SBNC incluem sistema 10–20, períodos de olhos abertos e fechados e registro mínimo de 20 minutos com qualidade técnica satisfatória. Fotoestimulação e hiperventilação são métodos de ativação usuais quando não houver contraindicação. A decisão de realizar, modificar ou interromper procedimentos deve considerar o paciente, a supervisão médica e o protocolo do serviço.</p>
-          <p>Registre o estado do paciente, comandos, movimentos e eventos relevantes no momento em que ocorrerem. O técnico documenta a aquisição e comunica intercorrências; interpretação clínica e laudo cabem ao médico responsável. Fontes: <a href="https://sbnc.org.br/wp-content/uploads/2024/07/recomendacoes-eeg-rotina.pdf" target="_blank" rel="noopener">SBNC — recomendações para EEG de rotina</a> e <a href="https://sbnc.org.br/wp-content/uploads/2025/04/TCNICO_EM_ELETROENCEFALOGRAMA_-_INFORMATIVO_.pdf" target="_blank" rel="noopener">SBNC (2025)</a>.</p>
+          <h3><span class="step-n">5</span>O que conferir num EEG de rotina</h3>
+          <p>A recomendação da SBNC para EEG de rotina resume um registro mínimo de 20 minutos, com períodos de olhos abertos e fechados. A mesma recomendação inclui fotoestimulação e hiperventilação quando não houver contraindicação. A diretriz conjunta IFCN/ILAE também sugere 20 minutos para EEG de rotina, sem contar o tempo de preparo; para EEG de sono, sugere 30 minutos. São recomendações condicionais: o protocolo e a situação do paciente podem exigir ajustes.</p>
+          <p>Durante o registro, anote o estado do paciente, comandos, movimentos e eventos relevantes quando acontecerem. O papel do app aqui é treinar aquisição e documentação técnica; ele não ensina a fazer diagnóstico nem laudo.</p>
+          <p class="ref-source">Fontes: <a href="https://sbnc.org.br/wp-content/uploads/2024/07/recomendacoes-eeg-rotina.pdf" target="_blank" rel="noopener">SBNC — EEG de rotina</a>, <a href="https://www.ilae.org/files/dmfile/eeg-minimum-standards.pdf" target="_blank" rel="noopener">IFCN/ILAE (2023)</a> e <a href="https://sbnc.org.br/wp-content/uploads/2025/04/TCNICO_EM_ELETROENCEFALOGRAMA_-_INFORMATIVO_.pdf" target="_blank" rel="noopener">SBNC — informativo para técnicos (2025)</a>.</p>
         </div>
+
         <div class="ref-card">
-          <h3><span class="step-n">6</span>Fontes e revisão</h3>
-          <p>Conteúdo técnico revisado em <strong>19/12/2026</strong>. Recomendações podem variar conforme população, modalidade do exame, equipamento e protocolo institucional.</p>
+          <h3><span class="step-n">6</span>Fontes consultadas e data da revisão</h3>
+          <p>Revisei estes documentos em <strong>19/12/2026</strong>. A ACNS ainda lista sua Guideline 1 de 2016 como referência técnica; a recomendação conjunta IFCN/ILAE para EEG de rotina e sono é de 2023.</p>
           <ul style="margin-left:20px;font-size:13px;line-height:1.8;">
-            <li><a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC — Recomendação para localização de eletrodos e montagens de EEG</a> (2017).</li>
-            <li><a href="https://sbnc.org.br/wp-content/uploads/2024/07/recomendacoes-eeg-rotina.pdf" target="_blank" rel="noopener">SBNC — Recomendações para realização do EEG de rotina.</a></li>
-            <li><a href="https://sbnc.org.br/wp-content/uploads/2025/04/TCNICO_EM_ELETROENCEFALOGRAMA_-_INFORMATIVO_.pdf" target="_blank" rel="noopener">SBNC — Informativo para técnicos em EEG</a> (2025): formação, aquisição e documentação.</li>
-            <li><a href="https://www.acns.org/UserFiles/file/Guideline1-MinimumTechnicalRequirementsforPerofrmingClinicalEEG_v1.pdf" target="_blank" rel="noopener">ACNS — Guideline 1: Minimum Technical Requirements</a> (2016).</li>
-            <li><a href="https://www.ilae.org/files/dmfile/eeg-minimum-standards.pdf" target="_blank" rel="noopener">IFCN/ILAE — Minimum standards for routine and sleep EEG</a> (2023): recomendações condicionais, com evidência geral baixa ou moderada.</li>
+            <li><a href="https://sbnc.org.br/wp-content/uploads/2025/04/1512584738_Norma_montagens_EEG_.pdf" target="_blank" rel="noopener">SBNC — Recomendação para localização de eletrodos e montagens de EEG</a>, 27 nov. 2017.</li>
+            <li><a href="https://sbnc.org.br/wp-content/uploads/2024/07/recomendacoes-eeg-rotina.pdf" target="_blank" rel="noopener">SBNC — Recomendações para realização do EEG de rotina</a>, disponível nas notas técnicas da sociedade.</li>
+            <li><a href="https://sbnc.org.br/wp-content/uploads/2025/04/TCNICO_EM_ELETROENCEFALOGRAMA_-_INFORMATIVO_.pdf" target="_blank" rel="noopener">SBNC — Informativo para técnicos em EEG</a>, 1 abr. 2025.</li>
+            <li><a href="https://www.acns.org/UserFiles/file/Guideline1-MinimumTechnicalRequirementsforPerofrmingClinicalEEG_v1.pdf" target="_blank" rel="noopener">ACNS — Guideline 1: Minimum Technical Requirements for Performing Clinical Electroencephalography</a>, ago. 2016.</li>
+            <li>Peltola et al. — <a href="https://doi.org/10.1016/j.clinph.2023.01.002" target="_blank" rel="noopener">Routine and sleep EEG: Minimum recording standards of the IFCN and ILAE</a>, 2023. A publicação classifica a qualidade geral da evidência como baixa ou moderada e suas recomendações como condicionais.</li>
           </ul>
-          <div class="nota">Material de estudo técnico. Não substitui treinamento supervisionado, instruções do fabricante ou protocolo local. O app ensina posicionamento e documentação, não diagnóstico.</div>
+          <div class="nota">Use este material como apoio de estudo. Para executar um exame, siga treinamento supervisionado, instruções do fabricante e protocolo do serviço.</div>
         </div>
       </div>
     </div>
