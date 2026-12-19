@@ -34,7 +34,7 @@ Três modos de prática, cada um com 3 níveis de dificuldade (Linha Média → 
 - Marque "Eu sabia" ou "Preciso revisar" para o app priorizar os cartões que você mais erra.
 
 ### 📖 Referências
-Conteúdo técnico revisado em 19/12/2026: sistema 10-20, nomenclatura e equivalências 10-10, sequência de medição, referência versus terra, qualidade do registro de rotina e fontes SBNC/ACNS/IFCN-ILAE com links dentro do app. O mapa é esquemático; as medidas devem ser feitas no paciente. O material ensina aquisição e documentação, não diagnóstico.
+O guia explica o sistema 10-20, como ler os nomes dos eletrodos, como pensar nas medidas da cabeça e a diferença entre referência e terra. Também resume recomendações para EEG de rotina. Cada bloco mostra suas fontes; elas foram revisadas em 19/12/2026. O mapa é esquemático: faça as medidas no paciente. O app treina aquisição e documentação, não diagnóstico.
 
 ### 📋 Tabela de Eletrodos
 Lista completa dos 21 eletrodos, pesquisável e filtrável por região.
