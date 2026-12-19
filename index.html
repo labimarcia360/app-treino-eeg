@@ -95,6 +95,7 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
 
 #t-map { flex-direction: row; }
 .map-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 16px; overflow-y: auto; }
+.map-note { color: var(--text-dim); font-size: 11px; text-align: center; margin: -6px 0 10px; }
 .side { width: 300px; min-width: 300px; border-left: 1px solid var(--border); background: var(--panel-soft); padding: 20px; overflow-y: auto; }
 
 /* LEGENDA */
@@ -299,13 +300,14 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
     <div id="t-map" class="tab-content active">
       <div class="map-wrap">
         <div class="legend" id="map-legend"></div>
+        <p class="map-note">Esquema didático, sem escala. Faça as medidas no paciente.</p>
         <svg id="svg-map" viewBox="0 0 540 575" style="width:100%;max-width:520px" role="img" aria-label="Vista superior do crânio com eletrodos do sistema 10-20"></svg>
       </div>
 
       <div class="side">
         <div class="empty-st" id="empty-st">
           <p>Selecione um eletrodo</p>
-          <span>Toque em qualquer ponto colorido para ver localização e funções</span>
+          <span>Toque em um ponto para consultar sua posição, região e lateralidade</span>
         </div>
         <div id="el-info" style="display:none"></div>
       </div>
@@ -318,15 +320,15 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
         <div class="train-modes">
           <div class="mode-btn sel" id="mode-quiz-btn" onclick="setTrainMode('quiz')">
             <div class="mt">🎯 Quiz de Localização</div>
-            <div class="md">Veja o nome do eletrodo e clique no ponto certo do mapa.</div>
+            <div class="md">Veja o nome do eletrodo e clique no ponto correspondente do mapa esquemático.</div>
           </div>
           <div class="mode-btn" id="mode-flash-btn" onclick="setTrainMode('flash')">
-            <div class="mt">🔄 Flashcards de Função</div>
-            <div class="md">Veja o eletrodo e tente lembrar sua região e função antes de virar.</div>
+            <div class="mt">🔄 Flashcards de Posição</div>
+            <div class="md">Veja o eletrodo e recorde sua região e lateralidade antes de virar.</div>
           </div>
           <div class="mode-btn" id="mode-puzzle-btn" onclick="setTrainMode('puzzle')">
             <div class="mt">🧩 Quebra-cabeça de Posicionamento</div>
-            <div class="md">Toque no eletrodo e depois no ponto certo do crânio, como na colocação real.</div>
+            <div class="md">Toque no eletrodo e depois no ponto certo do crânio, no mapa esquemático.</div>
           </div>
         </div>
 
@@ -496,7 +498,7 @@ header p { font-size: 11px; color: var(--text-dim); font-family: 'Montserrat', s
         <input type="text" class="tbl-search" id="tbl-search" placeholder="Buscar por nome, região ou hemisfério..." oninput="filterTable()">
         <table class="ref-table">
           <thead>
-            <tr><th>Eletrodo</th><th>Região</th><th>Hemisfério</th><th>Nota de posicionamento</th></tr>
+            <tr><th>Eletrodo</th><th>Região no couro cabeludo</th><th>Hemisfério</th><th>Nota de posicionamento</th></tr>
           </thead>
           <tbody id="tbl-body"></tbody>
         </table>
@@ -546,13 +548,13 @@ const REGION_COLORS = {
 const electrodes = [
   { id: 'Fp1', x: 200, y: 110, color: REGION_COLORS.frontal, reg: 'Frontopolar', hem: 'Esquerdo', desc: 'Posição frontopolar esquerda no couro cabeludo; não identifica, por si só, uma fonte cortical específica.' },
   { id: 'Fp2', x: 340, y: 110, color: REGION_COLORS.frontal, reg: 'Frontopolar', hem: 'Direito', desc: 'Posição frontopolar direita no couro cabeludo; não identifica, por si só, uma fonte cortical específica.' },
-  { id: 'F7',  x: 130, y: 180, color: REGION_COLORS.frontal, reg: 'Frontal Inferior', hem: 'Esquerdo', desc: 'Posição frontal lateral esquerda no sistema 10–20.' },
+  { id: 'F7',  x: 130, y: 180, color: REGION_COLORS.frontal, reg: 'Frontal lateral', hem: 'Esquerdo', desc: 'Posição frontal lateral esquerda no sistema 10–20.' },
   { id: 'F3',  x: 190, y: 190, color: REGION_COLORS.frontal, reg: 'Frontal', hem: 'Esquerdo', desc: 'Posição frontal esquerda no sistema 10–20.' },
   { id: 'Fz',  x: 270, y: 190, color: REGION_COLORS.frontal, reg: 'Frontal', hem: 'Linha Média', desc: 'Posição frontal na linha média (z = zero).' },
   { id: 'F4',  x: 350, y: 190, color: REGION_COLORS.frontal, reg: 'Frontal', hem: 'Direito', desc: 'Posição frontal direita no sistema 10–20.' },
   { id: 'F8',  x: 410, y: 180, color: REGION_COLORS.frontal, reg: 'Frontal Inferior', hem: 'Direito', desc: 'Posição frontal lateral direita no sistema 10–20.' },
 
-  { id: 'T3',  x: 100, y: 288, color: REGION_COLORS.temporal, reg: 'Temporal Médio', hem: 'Esquerdo', desc: 'Posição temporal esquerda; também chamada T7 na nomenclatura expandida 10–10.' },
+  { id: 'T3',  x: 100, y: 288, color: REGION_COLORS.temporal, reg: 'Temporal lateral', hem: 'Esquerdo', desc: 'Posição temporal esquerda; também chamada T7 na nomenclatura expandida 10–10.' },
   { id: 'C3',  x: 180, y: 288, color: REGION_COLORS.central, reg: 'Central', hem: 'Esquerdo', desc: 'Posição central esquerda no sistema 10–20.' },
   { id: 'Cz',  x: 270, y: 288, color: REGION_COLORS.central, reg: 'Central', hem: 'Linha Média', desc: 'Posição central na linha média (vértice).' },
   { id: 'C4',  x: 360, y: 288, color: REGION_COLORS.central, reg: 'Central', hem: 'Direito', desc: 'Posição central direita no sistema 10–20.' },
@@ -746,7 +748,7 @@ function renderExploreMap() {
         <span class="tag">${el.id}</span>
         <h2>${el.id}</h2>
         <span class="reg">${el.reg} • Hemisfério ${el.hem}</span>
-        <h4>Função / Captação Clínica</h4>
+        <h4>Posição no couro cabeludo</h4>
         <p>${el.desc}</p>
       `;
     });
