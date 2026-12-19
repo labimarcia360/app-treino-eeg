@@ -34,7 +34,7 @@ Três modos de prática, cada um com 3 níveis de dificuldade (Linha Média → 
 - Marque "Eu sabia" ou "Preciso revisar" para o app priorizar os cartões que você mais erra.
 
 ### 📖 Referências
-Conteúdo didático em cards: o que é o Sistema 10-20, nomenclatura dos eletrodos, letras e regiões, numeração (pares/ímpares), e a diferença entre eletrodo de referência e eletrodo terra.
+Conteúdo técnico revisado em 19/12/2026: sistema 10-20, nomenclatura e equivalências 10-10, sequência de medição, referência versus terra, qualidade do registro de rotina e fontes SBNC/ACNS/IFCN-ILAE com links dentro do app. O mapa é esquemático; as medidas devem ser feitas no paciente. O material ensina aquisição e documentação, não diagnóstico.
 
 ### 📋 Tabela de Eletrodos
 Lista completa dos 21 eletrodos, pesquisável e filtrável por região.
