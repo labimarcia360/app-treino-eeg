@@ -13,7 +13,7 @@ Aplicativo web interativo para treinar a localização, a função e a colocaç�
 
 ### 🧠 Mapa
 Mapa interativo do crânio com os eletrodos nas posições do Sistema 10-20.
-- Toque/clique em um eletrodo para ver no painel ao lado: nome, região e função clínica.
+- Toque/clique em um eletrodo para ver no painel ao lado: nome, região e posição no couro cabeludo.
 - Use para consulta livre antes ou durante o treino.
 
 ### 🎯 Treino
@@ -29,8 +29,8 @@ Três modos de prática, cada um com 3 níveis de dificuldade (Linha Média → 
 - Se errar o ponto, ele pisca em vermelho e a etiqueta continua selecionada para nova tentativa.
 - Objetivo: montar o mapa completo com o menor número de erros — simula a colocação real dos eletrodos.
 
-**Flashcards de Função**
-- Mostra o eletrodo; a pessoa tenta lembrar região/função antes de virar a carta.
+**Flashcards de Posição**
+- Mostra o eletrodo; a pessoa tenta lembrar região e lateralidade antes de virar a carta.
 - Marque "Eu sabia" ou "Preciso revisar" para o app priorizar os cartões que você mais erra.
 
 ### 📖 Referências
